@@ -1,0 +1,60 @@
+#DecryptedLabel, #VerifyLabel {
+    color: #AAAAAA;
+    margin-top: 5px;
+    -unity-font-style: italic;
+}
+
+.container {
+    padding: 10px;
+    background-color: #2D2D2D;
+    height: 100%;
+}
+
+.header {
+    font-size: 20px;
+    color: white;
+    -unity-font-style: bold;
+    margin-bottom: 10px;
+    align-self: center;
+}
+
+.subheader {
+    font-size: 16px;
+    color: #dddddd;
+    margin-bottom: 5px;
+    -unity-font-style: bold;
+}
+
+.block {
+    margin-bottom: 10px;
+    padding: 8px;
+    border-width: 1px;
+    border-color: #555555;
+    background-color: #383838;
+}
+
+.unity-text-field {
+    margin-bottom: 3px;
+    font-size: 10px; 
+}
+
+.unity-label {
+    color: white;
+}
+
+.unity-button {
+    margin-top: 3px;
+    margin-bottom: 5px;
+    height: 25px;
+    font-size: 12px;
+    background-color: #4A4A4A;
+    color: white;
+}
+
+.unity-button:hover {
+    background-color: #5A5A5A;
+}
+
+.unity-button:active {
+    background-color: #2A2A2A;
+}

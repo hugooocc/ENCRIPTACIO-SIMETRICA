@@ -1,0 +1,30 @@
+# Node.js
+node_modules/
+dist/
+.env
+
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svnnPd
+*.opendb
+*.VC.db
+
+# OS
+.DS_Store
+Thumbs.db
+

@@ -1,0 +1,26 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:Style src="MainStyle.uss" />
+    <ui:VisualElement class="container">
+        <ui:Label text="Encryption Demo" class="header" />
+        
+        <!-- Encryption Block -->
+        <ui:VisualElement class="block">
+            <ui:Label text="Encryption / Decryption" class="subheader" />
+            <ui:TextField label="Text:" name="TextInput" />
+            <ui:Button text="Encrypt" name="EncryptBtn" />
+            <ui:TextField label="Encrypted:" name="EncryptedOutput" readonly="true" />
+            <ui:Button text="Decrypt" name="DecryptBtn" />
+            <ui:Label name="DecryptedLabel" text="Decrypted text will appear here" />
+        </ui:VisualElement>
+
+        <!-- Hashing Block -->
+        <ui:VisualElement class="block">
+            <ui:Label text="Password Hashing" class="subheader" />
+            <ui:TextField label="Password:" name="PasswordInput" password="true" />
+            <ui:Button text="Generate Hash" name="HashBtn" />
+            <ui:TextField label="Hash:" name="HashOutput" readonly="true" />
+            <ui:Button text="Verify" name="VerifyBtn" />
+            <ui:Label name="VerifyLabel" text="Verification result" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
